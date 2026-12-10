@@ -1,0 +1,6 @@
+{
+  "plugin.description": "使用 Pi CLI (RPC) 作为智能体运行时。",
+  "options.model.description": "这个运行时开会话时用的模型。",
+  "options.effort.description": "模型作答前推理的程度，可选的档位取决于模型。",
+  "options.api_key.description": "覆盖当前模型所属提供方的 API Key；也可用 api_key_env 指定存放密钥的环境变量名。"
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.description": "Pi CLI (RPC) as an agent's harness.",
+  "options.model.description": "The model this runtime starts its sessions with.",
+  "options.effort.description": "How much the model reasons before it answers; the choices depend on the model.",
+  "options.api_key.description": "An API key override for the configured model's provider; api_key_env names an environment variable holding it instead."
+}
