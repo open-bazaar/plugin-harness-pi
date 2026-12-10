@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    "mcp-once",
+    "bcc",
+    "full-access",
+    "recovery",
+    "refresh"
+  ],
+  "full_access_scenarios": ["full-access"],
+  "api_key_env": "OPENAI_API_KEY",
+  "api_key_option": "api_key",
+  "model_option": "model",
+  "inspect_mcp_tool": true,
+  "mcp_prompt_tool": "mcp__test__get_value",
+  "mcp_tool_name": "mcp__test__get_value",
+  "mcp_approval_action": "mcp__test__get_value",
+  "command_approval_action": "command_execution",
+  "steer_input": "Please keep your reply brief.",
+  "process_match": ["pi"],
+  "process_env_key": "PI_CODING_AGENT_DIR",
+  "instruction_files": ["AGENTS.md"],
+  "refresh_file": "AGENTS.md",
+  "prepare_script": "tests/prepare-e2e.sh",
+  "verify_source_audit": true,
+  "verify_model_updated": true,
+  "command_detail_mode": "exit_and_cwd",
+  "verify_mcp_detail": true
+}
